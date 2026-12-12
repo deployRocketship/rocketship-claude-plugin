@@ -21,10 +21,6 @@ The plugin uses the Rocketship connector at https://deployrocketship.com/mcp. If
 
 On claude.ai and in the Claude desktop app, your market shows up as a card: about how many decision makers match, three of them, and a button that opens the search in Rocketship. In Claude Code, the same answer comes as text with a link.
 
-![The Rocketship market card in Claude. Example only: the names, businesses and numbers are made up.](screenshots/market-card.png)
-
-Example only. The names, businesses and numbers on this card are made up.
-
 ## Get started
 
 1. Add the Rocketship plugin: on claude.ai or in the Claude desktop app, from Customize, then Plugins. In Claude Code, run `/plugin directory` and pick Rocketship.
