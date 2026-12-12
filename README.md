@@ -66,6 +66,14 @@ Example only. The names, businesses and numbers on this card are made up.
 - Data is handled under the Rocketship Privacy Policy, which has a section on Claude: https://deployrocketship.com/privacy
 - To end the connection, remove Rocketship in Claude's connector settings, or in Rocketship open Settings, then Connected accounts, then Connected AI assistants, and choose Disconnect.
 
+## Contact data: sources, legal basis and removal
+
+**Sources.** Business contact details (name, title, company, work email, phone, public profile link) come from B2B data providers Icypeas, Limadata and Enrich Layer, and from the company's own public website. They are fetched only for the people the user picks.
+
+**Legal basis.** The Rocketship customer who sends the emails is the controller and relies on legitimate interests (GDPR Art. 6(1)(f)) for business-to-business outreach; US emails follow CAN-SPAM. Rocketship processes the data for that customer under its Data Processing Addendum: https://deployrocketship.com/dpa
+
+**Removal.** Reply to any email sent through Rocketship asking not to be contacted, and that sender stops. Or email support@deployrocketship.com to ask to be removed.
+
 ## Help
 
 - Guide: https://deployrocketship.com/claude
