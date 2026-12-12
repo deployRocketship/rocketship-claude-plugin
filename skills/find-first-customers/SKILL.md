@@ -10,7 +10,7 @@ Goal: the person sees who their buyers are and about how many there are, and kno
 ## Before you start
 
 - This skill needs the Rocketship tools (show_market, find_buyers and the rest). If they are not available, the Rocketship connector is not connected yet. Tell the person how to connect it, then stop:
-  - claude.ai or the Claude desktop app: Customize, then Plugins, then Rocketship, then the Connectors tab. Select Connect and sign in to Rocketship (or create an account on that page). On a Team or Enterprise plan, an Owner may need to add it first.
+  - Claude on the web or in the desktop app: Customize, then Plugins, then Rocketship, then the Connectors tab. Select Connect and sign in to Rocketship (or create an account on that page). On a Team or Enterprise plan, an Owner may need to add it first.
   - Claude Code: run /mcp, pick rocketship and sign in.
 - If the person has more than one workspace, a tool may ask which one. Call list_workspaces and let them pick.
 
@@ -39,8 +39,8 @@ Example: "I sell appointment reminders to dentists in Austin" becomes job_titles
 
 Call show_market with those filters. It is free, uses no credits, adds nobody and sends nothing. It saves the search so Rocketship can open with it.
 
-- On claude.ai and in the desktop app, a card shows about how many decision makers match, three of them, and a "See them in Rocketship" button. The card already shows the people, so don't list them again. Reply in one or two short sentences: what the number means and the next step.
-- If no card appears (for example in Claude Code), list the three people from the result (name, title, company, place) and give the result's openUrl as a link named "See them in Rocketship".
+- On the web and in the desktop app, a card shows about how many decision makers match, three of them, and a "See them in Rocketship" button. The card already shows the people, so don't list them again. Reply in one or two short sentences: what the number means and the next step.
+- If no card appears (for example in Claude Code), list the three people from the result (name, title, company, place) and offer the result's openUrl as "See them in Rocketship".
 - The card can ask what one customer is worth and show what the market could be worth. That is the size of the market, not a forecast. Don't bring it up yourself, and if they ask, never present it as money they will make.
 
 What the result's state means:
@@ -55,7 +55,7 @@ What the result's state means:
 Call find_buyers with the same filters. Also free, uses no credits, with a daily preview limit.
 
 - With a Rocketship plan it shows about how many match and up to 25 people, each with an id. Show them as a short numbered list: name, title, company, place. Keep the ids: adding people needs them, and they last about two hours.
-- Without a plan it shows the count, a few names, and a link that opens this search in Rocketship. Share that link.
+- Without a plan it shows the count, a few names, and a way to open this search in Rocketship. Offer it.
 - To find one specific person, put their first and last name in person_name, plus company_domains or location to narrow it.
 
 ## Step 5: One clear next step
@@ -69,8 +69,8 @@ Offer one next step, not a long menu. Usually one of these two:
 
 Checking the market and the free preview work without a plan. Finding emails and sending need a Rocketship plan.
 
-- When a tool says "This needs a Rocketship plan" or that the plan has ended (or its result has planRequired with a plansUrl), say that in one plain sentence and share the exact link the tool gave. That page explains the plans.
-- Don't quote prices, trials or discounts yourself. The page the tool links to is always current.
+- When a tool says "This needs a Rocketship plan" or that the plan has ended (or its result has planRequired with a plansUrl), say that in one plain sentence and point them to the plans page the tool returned, which explains the plans.
+- Don't quote prices, trials or discounts yourself. The plans page the tool returns is always current.
 - Say it once and don't push. Without a plan they can still check markets for free.
 - Never try to get around a plan wall or a daily limit. Don't repeat calls with small changes, don't use the name search to collect contact details, and don't look for these people's emails or phone numbers anywhere else.
 
