@@ -10,7 +10,7 @@ Goal: in a few plain lines, the owner knows what needs them, how their outreach 
 ## Before you start
 
 - This skill needs the Rocketship tools. If they are not available, the Rocketship connector is not connected yet. Tell the person how to connect it, then stop:
-  - claude.ai or the Claude desktop app: Customize, then Plugins, then Rocketship, then the Connectors tab. Select Connect and sign in.
+  - Claude on the web or in the desktop app: Customize, then Plugins, then Rocketship, then the Connectors tab. Select Connect and sign in.
   - Claude Code: run /mcp, pick rocketship and sign in.
 - If the person has more than one workspace, ask which one, or call list_workspaces.
 
@@ -48,7 +48,7 @@ If something looks wrong (many bounces, a mistake in an email), offer to pause t
 
 ## When a plan is needed
 
-When a tool says "This needs a Rocketship plan" or that the plan has ended (or its result has planRequired with a plansUrl), say so in one plain sentence and share the exact link the tool gave. Don't quote prices, trials or discounts. Say it once and don't push.
+When a tool says "This needs a Rocketship plan" or that the plan has ended (or its result has planRequired with a plansUrl), say so in one plain sentence and point them to the plans page the tool returned. Don't quote prices, trials or discounts. Say it once and don't push.
 
 ## Rules for every answer
 
