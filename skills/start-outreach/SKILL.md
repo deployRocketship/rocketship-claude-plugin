@@ -10,7 +10,7 @@ Goal: the right people are in Rocketship with their emails, and emails go out fr
 ## Before you start
 
 - This skill needs the Rocketship tools. If they are not available, the Rocketship connector is not connected yet. Tell the person how to connect it, then stop:
-  - claude.ai or the Claude desktop app: Customize, then Plugins, then Rocketship, then the Connectors tab. Select Connect and sign in.
+  - Claude on the web or in the desktop app: Customize, then Plugins, then Rocketship, then the Connectors tab. Select Connect and sign in.
   - Claude Code: run /mcp, pick rocketship and sign in.
 - If the person has more than one workspace, ask which one, or call list_workspaces.
 - You need people from a recent find_buyers preview. If you don't have their ids, run find_buyers first (the find-first-customers skill).
@@ -19,7 +19,7 @@ Goal: the right people are in Rocketship with their emails, and emails go out fr
 
 Unless they already said which, say this in two short lines, then follow their choice:
 
-1. Rocketship runs it. In Rocketship, the AI salesperson reads each buyer's own website, writes to each one, sends from the owner's Gmail, follows up, answers replies and books meetings on its own. It is set up in Rocketship: use the "See them in Rocketship" link from show_market, or https://deployrocketship.com/rocketship/workers. If list_campaigns shows a campaign the AI writes, you can start or pause it here with set_campaign_state when they ask. Starting it sends real emails to the people in it: say how many (list_campaigns shows it) and wait for a clear yes.
+1. Rocketship runs it. In Rocketship, the AI salesperson reads each buyer's own website, writes to each one, sends from the owner's Gmail, follows up, answers replies and books meetings on its own. It is set up in Rocketship: use the "See them in Rocketship" button from show_market, or open AI salesperson in Rocketship. If list_campaigns shows a campaign the AI writes, you can start or pause it here with set_campaign_state when they ask. Starting it sends real emails to the people in it: say how many (list_campaigns shows it) and wait for a clear yes.
 2. Write it here, together. Add the people, write the emails with them, then start it. Rocketship sends each email and each follow-up on schedule from their Gmail. In a campaign written here, replies come to the owner to answer: Rocketship does not answer them or book meetings for that campaign.
 
 ## Write it here, step by step
@@ -71,7 +71,7 @@ Nothing is sent. set_campaign_state says why in plain words, or its result has s
 
 - no_gmail: connect Gmail in Rocketship Settings, then ask again.
 - out_of_credits or out_of_leads: add more in Rocketship, or start fewer people.
-- plan_required or plan_limit: say it needs a Rocketship plan or a bigger one, once, with the link the tool gave if there is one.
+- plan_required or plan_limit: say it needs a Rocketship plan or a bigger one, once, with the plans page the tool returned if there is one.
 - payment_paused: update the billing details on the Rocketship Account page.
 - not_ready: something in Rocketship is holding it, such as a safety switch or nobody to send to. Pass on the tool's words.
 
@@ -83,7 +83,7 @@ Don't retry in a loop, don't make a new campaign or workspace to get around it, 
 
 ## When a plan is needed
 
-When a tool says "This needs a Rocketship plan", or names the plan it needs (or its result has planRequired with a plansUrl), say so in one plain sentence and share the exact link the tool gave. Don't quote prices, trials or discounts. Say it once and don't push.
+When a tool says "This needs a Rocketship plan", or names the plan it needs (or its result has planRequired with a plansUrl), say so in one plain sentence and point them to the plans page the tool returned. Don't quote prices, trials or discounts. Say it once and don't push.
 
 ## Rules for every answer
 
