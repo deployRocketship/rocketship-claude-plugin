@@ -2,7 +2,7 @@
 
 Rocketship gets you customers. This plugin lets Claude find your buyers, reach them from your own Gmail, and tell you who replied, step by step, inside your own Rocketship account.
 
-It bundles the Rocketship connector with four skills that teach Claude how to use it well: ask the right question first, show you your market for free, ask before anything that uses credits, and send nothing until you say start.
+It bundles the Rocketship connector with five skills that teach Claude how to use it well: ask the right question first, show you your market for free, ask before anything that uses credits, and send nothing until you say start.
 
 Works in Claude chat (web, desktop and mobile), Cowork and Claude Code.
 
@@ -10,6 +10,7 @@ Works in Claude chat (web, desktop and mobile), Cowork and Claude Code.
 
 | Skill | What Claude does |
 | --- | --- |
+| Customers for this app | In Claude Code, with your project open: reads the README, package.json and landing page text, says in plain words who would buy what you built, and asks before anything leaves the project. Then shows your market. |
 | Find first customers | Asks what you sell and who buys it, in one question. Shows your market for free: about how many decision makers match, three of them by name, and a button that opens the search in Rocketship. Shows more people when you want them. |
 | Start outreach | Adds the people you pick and finds their emails (it asks first, because that uses credits). Writes a short email with follow-ups together with you, and starts it only when you say so. You answer the replies to a campaign written here. Or points you to Rocketship's AI salesperson, set up in Rocketship, which writes to each buyer, follows up, answers replies and books meetings on its own. |
 | Check results | Today at a glance, who replied, what was sent, how each campaign is doing, and your pipeline, in a few plain lines with one next step. |
@@ -27,6 +28,17 @@ On claude.ai and in the Claude desktop app, your market shows up as a card: abou
 2. Connect Rocketship. On claude.ai or in the desktop app, open the plugin's Connectors tab and select Connect (on a Team or Enterprise plan, an Owner adds the connector first). In Claude Code, run `/mcp` and sign in to rocketship.
 3. Sign in with your Rocketship account, or create one on the sign-in page.
 4. Ask Claude: "Find my first customers."
+
+## Just finished building something?
+
+Open the project in Claude Code and type "Get my first customers", or run `/rocketship:customers-for-this-app`.
+
+1. Claude reads a few files: the README, package.json and the text of your landing page. The skill tells it never to open .env files, keys, databases or logs.
+2. It says who would buy it, and why, from what your project says.
+3. It shows you the exact words it would send to Rocketship (job titles, kinds of business, a place, a company size) and waits for your yes. The skill tells it to send nothing else: not your code, your files or your app's name.
+4. You see about how many buyers match, and a few of them by name.
+
+Rocketship finds people who work at businesses. If your app is for consumers, Claude says so.
 
 ## Try asking
 
@@ -55,10 +67,10 @@ On claude.ai and in the Claude desktop app, your market shows up as a card: abou
 
 ## Data
 
-- The plugin itself is text: a manifest, the connector address and four skills written as plain instructions. It runs no code, has no scripts or hooks, and stores nothing.
+- The plugin itself is text: a manifest, the connector address and five skills written as plain instructions. It runs no code, has no scripts or hooks, and stores nothing.
 - Everything goes through the Rocketship connector at https://deployrocketship.com/mcp, which you sign in to with OAuth. Your Rocketship password never reaches Claude.
 - Claude sends Rocketship only what each request needs: for example the job titles, kinds of business and places you describe, the people you choose to add, the emails you write, and start or pause requests. Rocketship sends back counts, people (name, title, company, place, and emails once found), your campaign, reply and pipeline numbers, and the Reddit and Quora threads Conversations found, with their drafted replies.
-- Rocketship does not read your Claude conversations, memory or files.
+- Rocketship does not read your Claude conversations, memory or files. When you use Customers for this app, Claude reads project files on your computer the way it does for any request, and Rocketship gets only the search words you said yes to.
 - Data is handled under the Rocketship Privacy Policy, which has a section on Claude: https://deployrocketship.com/privacy
 - To end the connection, remove Rocketship in Claude's connector settings, or in Rocketship open Settings, then Connected accounts, then Connected AI assistants, and choose Disconnect.
 
