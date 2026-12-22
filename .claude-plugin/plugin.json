@@ -1,8 +1,8 @@
 {
   "name": "rocketship",
   "displayName": "Rocketship",
-  "version": "1.0.3",
-  "description": "Rocketship gets you customers. Tell Claude who you sell to and see how many buyers match, free. Then add the right people, email them from your own Gmail with follow-ups, and see who replied.",
+  "version": "1.1.0",
+  "description": "Rocketship gets you customers. In a project, it reads what you built and says who would buy it. Then see how many buyers match, free, add the right people, email them from your own Gmail with follow-ups, and see who replied.",
   "author": {
     "name": "Rocketship",
     "email": "support@deployrocketship.com",
@@ -20,7 +20,10 @@
     "prospecting",
     "outreach",
     "cold email",
-    "find customers"
+    "find customers",
+    "first customers",
+    "go to market",
+    "launch"
   ],
   "icon": "./logo.png",
   "documentationUrl": "https://deployrocketship.com/claude",
